@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "chuangyu-ops-snapshot-v3",
+  "timezone": "Asia/Shanghai",
+  "readAt": "2026-12-09T07:00:32+08:00",
+  "stores": [
+    {
+      "storeKey": "chuangyu",
+      "storeName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "connectId": "alibaba:1203e104944c",
+      "demo": false,
+      "readAt": "2026-12-09T07:00:32+08:00",
+      "sources": [{"type":"local_data","catalogId":"business-data","namespace":"alibaba_store_business_v3","datasets":["store_overview","chat_conversation_daily","chat_conversations","chat_message_facts"],"evidenceId":"e0af67fb-9c85-4e51-80f0-f81647956dc3","resultHash":"f43ebcba7871524f9dfcfef282d09d383e08ac4a97e1c3455d8c4cf4dec84a90"}],
+      "coverage": {"storeOverview":{"start":"2025-12-07","endExclusive":"2026-12-08","complete":true,"rowCount":366},"chatConversationDaily":{"start":"2026-11-09","endExclusive":"2026-12-09","complete":true,"rowCount":1116},"chatConversations":{"start":"2026-11-09","endExclusive":"2026-12-09","complete":true,"rowCount":443},"chatMessageFacts":{"start":"2026-11-09","endExclusive":"2026-12-09","complete":true,"rowCount":4286}},
+      "statistics": {"storeOverview":{"days":366,"businessLeads":2667,"inquiries":181,"orders":143,"gmvUsd":196977.27},"chat":{"activeConversations":443,"activeDayRows":1086,"buyerActiveRows":197,"sellerActiveRows":1038},"messages":{"messageRows":4286,"messageConversations":443,"buyerMessages":1030,"sellerMessages":3256}},
+      "fieldAvailability":{"available":["store_overview","chat_conversation_daily","chat_conversations","chat_message_facts"],"missingOrNotActive":["trade_orders","visitor_detail","communication_contacts","communication_conversations","buyer official L0-L4","owner mapping","fulfillment due dates","independent site data","email delivery/open/click data","group robot delivery receipts"],"reason":"本轮数据目录中这些数据集未激活或覆盖准备失败；未知字段保持为空，不使用替代数据推断。"},
+      "quality":{"warnings":["当前快照是 active_store 范围的经营汇总与 Chat 数据，不是三店逐店明细。","未把日级 unique buyer/person 指标跨日求和为周期去重人数。"]}
+    },
+    {
+      "storeKey": "yiliusheng",
+      "storeName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "connectId": "alibaba:21fccaa66e37",
+      "demo": false,
+      "readAt": "2026-12-09T07:00:32+08:00",
+      "sources": [{"type":"local_data","catalogId":"business-data","namespace":"alibaba_store_business_v3","datasets":["store_overview","chat_conversation_daily","chat_conversations","chat_message_facts","trade_orders"],"evidenceId":"aa9de914-79b2-4253-a091-416732a46dfd","chatEvidenceId":"e81efab9-1708-4b0d-aba9-dd80a4671d27","resultHash":"91c9e941a0219552829a04e16ddb7e2d4ff4e26cb9fed220341cb83696b1a5e7"}],
+      "coverage": {"storeOverview":{"start":"2025-12-07","endExclusive":"2026-12-08","complete":true,"rowCount":366},"chatConversationDaily":{"start":"2026-11-30","endExclusive":"2026-12-08","complete":true,"rowCount":203},"chatConversations":{"start":"2026-11-30","endExclusive":"2026-12-08","complete":true,"rowCount":123},"chatMessageFacts":{"start":"2026-11-30","endExclusive":"2026-12-08","complete":true,"rowCount":1602},"tradeOrders":{"start":"2026-12-07","endExclusive":"2026-12-08","complete":true,"rowCount":20}},
+      "statistics": {"storeOverview":{"days":366,"businessLeads":6596,"inquiries":341,"orders":422,"gmvUsd":223137.22},"chat":{"activeConversations":123,"activeDayRows":203,"buyerActiveRows":95,"sellerActiveRows":183},"messages":{"messageRows":1602,"messageConversations":123,"buyerMessages":522,"sellerMessages":1080},"tradeOrders":{"snapshotRows":20,"createdWindowRows":0,"usdAmount":null,"cnyAmount":null}},
+      "fieldAvailability":{"available":["store_overview.metric_date","store_overview.business_leads","store_overview.inquiries","store_overview.orders","store_overview.gmv_usd","chat_conversation_daily.activity_date","chat_conversation_daily.conversation_id","chat_message_facts.message_date","chat_message_facts.sender_role","trade_orders snapshot (recent 20 rows)"],"missingOrNotActive":["communication_contacts","communication_conversations","buyer official L0-L4","buyer purchase history","customer company mapping","product mapping","owner mapping","fulfillment due dates","email delivery/open/click data","group robot delivery receipts"],"reason":"本轮已接入当前店铺经营、最近完整聊天窗口和订单快照；联系人/会话元数据未形成可用覆盖，未知字段保持为空。"},
+      "quality":{"warnings":["聊天更早的 2026-11-23 至 2026-11-30 窗口补数失败，因此未将该缺口填充为 0。","订单表是最近 20 笔快照，不代表全部历史订单；指定 2026-12-07 至 2026-12-08 创建窗口返回 0 行。","客户、负责人和 1/3/7/14/30 日节点暂未生成。"]}
+    },
+    {
+      "storeKey": "luojiang",
+      "storeName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "connectId": "alibaba:9794554852c7",
+      "demo": false,
+      "readAt": "2026-12-09T07:00:32+08:00",
+      "sources": [{"type":"local_data","catalogId":"business-data","namespace":"alibaba_store_business_v3","datasets":["store_overview","chat_conversation_daily","chat_conversations","chat_message_facts","trade_orders","trade_order_items"],"evidenceId":"3b678766-dde4-4a5d-b377-ea88134f8e84","resultHash":"babfe481a8364d32b17f851afa2b7f42b525c405a452f55a4c6a0204777db8c6","snapshotIds":["dac43eda-e89b-427f-8699-3e65905e8543","05b63b3d-7240-4d7f-a4ac-867ec1b149d4","695068fc-518f-4ec5-957a-160f2337fcae","68e0ca9d-ab9e-4d7c-a00e-538e5155ee3b"]}],
+      "coverage": {"storeOverview":{"start":"2025-12-07","endExclusive":"2026-12-08","complete":true,"rowCount":366},"chatConversationDaily":{"start":"2026-11-30","endExclusive":"2026-12-08","complete":true,"rowCount":293},"chatConversations":{"start":"2026-11-30","endExclusive":"2026-12-08","complete":true,"rowCount":130},"chatMessageFacts":{"start":"2026-11-30","endExclusive":"2026-12-08","complete":true,"rowCount":2594},"tradeOrders":{"start":"2026-12-07","endExclusive":"2026-12-08","complete":true,"rowCount":20},"tradeOrderItems":{"start":"2026-12-07","endExclusive":"2026-12-08","complete":true,"rowCount":27}},
+      "statistics": {"storeOverview":{"days":366,"businessLeads":5936,"inquiries":312,"orders":440,"gmvUsd":288571.48},"chat":{"activeConversations":130,"activeDayRows":285,"buyerActiveRows":163,"sellerActiveRows":249},"messages":{"messageRows":2594,"messageConversations":130,"buyerMessages":1083,"sellerMessages":1511},"tradeOrders":{"snapshotRows":20,"createdWindowRows":3,"usdAmount":1589,"cnyAmount":0}},
+      "fieldAvailability":{"available":["store_overview.metric_date","store_overview.business_leads","store_overview.inquiries","store_overview.orders","store_overview.gmv_usd","chat_conversation_daily.activity_date","chat_conversation_daily.conversation_id","chat_message_facts.message_date","chat_message_facts.sender_role","trade_orders snapshot (recent 20 rows)","trade_order_items snapshot (27 rows)"],"missingOrNotActive":["communication_contacts","communication_conversations","buyer official L0-L4","buyer purchase history","customer company mapping","product mapping","owner mapping","fulfillment due dates","email delivery/open/click data","group robot delivery receipts"],"reason":"本轮已接入当前第三家店铺经营、最近完整聊天窗口、订单和订单商品项快照；联系人/会话元数据未形成可用覆盖，未知字段保持为空。"},
+      "quality":{"warnings":["store_overview 当前查询结果未暴露 seller_ali_id 维度，快照按当前已切换店铺上下文归属。","订单表是最近 20 笔快照，不代表全部历史订单；本轮指定创建窗口返回 3 行。","客户、负责人和 1/3/7/14/30 日节点暂未生成。"]}
+    }
+  ],
+  "aggregate": {
+    "storeKey":"all",
+    "storeName":"全部已核实店铺",
+    "connectId":"aggregate",
+    "demo":false,
+    "readAt":"2026-12-09T07:00:32+08:00",
+    "sources":[],
+    "coverage":{},
+    "statistics": {"storeOverview":{"days":366,"businessLeads":15199,"inquiries":834,"orders":1005,"gmvUsd":708685.97},"chat":{"activeConversations":696,"activeDayRows":1574,"buyerActiveRows":455,"sellerActiveRows":1470},"messages":{"messageRows":8482,"messageConversations":696,"buyerMessages":2635,"sellerMessages":5847},"tradeOrders":{"snapshotRows":60,"createdWindowRows":3,"usdAmount":1589,"cnyAmount":0}},
+    "fieldAvailability":{"available":["已核实店铺范围：Quanzhou Chuangyu Textile Co., Ltd.","已核实店铺范围：Quanzhou Yiliusheng Technology Co., Ltd.","已核实店铺范围：Quanzhou City Luojiang District Shuangyang Ajie Department Store"],"missingOrNotActive":["客户明细","负责人映射","履约截止日期","communication_contacts","communication_conversations"],"reason":"汇总仅聚合本轮取得独立证据的三家店铺；各店铺指标按独立快照汇总，未接入字段保持待同步。"}
+  }
+}

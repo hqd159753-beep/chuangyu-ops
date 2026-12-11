@@ -1,0 +1,15 @@
+const fs = require('fs');
+const crypto = require('crypto');
+const d = JSON.parse(fs.readFileSync('public/backend-inquiries.json', 'utf8'));
+const n = JSON.parse(fs.readFileSync('public/november-inquiries.json', 'utf8'));
+const src = fs.readFileSync('src/App.tsx', 'utf8');
+if (d.records.length !== 115 || d.unlinkedRecords.length !== 1 || d.counts.excludedAssistantEva !== 6) throw new Error('后台记录边界失败');
+if (d.records.some((r) => r.contactName === 'Assistant Eva' || r.countryCode.toUpperCase() === 'CN')) throw new Error('助手记录混入');
+if (!src.includes("MQ: '马提尼克'") || !src.includes("SO: '索马里'")) throw new Error('国家中文映射缺失');
+const counts = Object.fromEntries(n.scopes.map((s) => [s.storeKey, s.rows.length]));
+if (counts.luojiang !== 77 || counts.chuangyu !== 987 || counts.yiliusheng !== 365 || n.aggregate.rows.length !== 1429) throw new Error('三店行数失败');
+if (n.scopes.flatMap((s) => s.rows).some((r) => r.customer_name || r.owner_name)) throw new Error('11月行被关联');
+const rel = 'public/november-inquiries.json';
+const hash = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+if (hash(rel) !== hash(`rollback-before-backend-inquiries-2026-12-09/${rel}`)) throw new Error('11月源数据改变');
+console.log(JSON.stringify({ backend: d.records.length, unlinked: d.unlinkedRecords.length, excludedAssistantEva: d.counts.excludedAssistantEva, storeRows: counts, aggregateRows: n.aggregate.rows.length, novemberUnchanged: true }, null, 2));

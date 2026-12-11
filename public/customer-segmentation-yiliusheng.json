@@ -1,0 +1,484 @@
+{
+  "schemaVersion": "customer-segmentation/v1",
+  "tierDefinitions": [
+    {
+      "key": "L0",
+      "label": "观察",
+      "description": "暂未形成明确采购信号"
+    },
+    {
+      "key": "L1",
+      "label": "初步需求",
+      "description": "已有接触或待确认需求"
+    },
+    {
+      "key": "L2",
+      "label": "明确需求",
+      "description": "需求阶段，需补齐规格或报价"
+    },
+    {
+      "key": "L3",
+      "label": "高意向",
+      "description": "报价、订单推进、待支付或明确意向"
+    },
+    {
+      "key": "L4",
+      "label": "成交/复购",
+      "description": "已成交、已下单、已收货或复购信号"
+    },
+    {
+      "key": "UNASSIGNED",
+      "label": "未分档",
+      "description": "证据不足，等待人工确认"
+    }
+  ],
+  "scope": {
+    "storeKey": "yiliusheng",
+    "store": "Quanzhou Yiliusheng Technology Co., Ltd.",
+    "accountScope": "全店全部已授权业务员",
+    "timeRange": {
+      "timezone": "Asia/Shanghai",
+      "start": "2026-12-04 00:00:00",
+      "end": "2026-12-10 09:48:00"
+    }
+  },
+  "records": [
+    {
+      "id": "yiliusheng:ndea-reid",
+      "customerKey": "yiliusheng:ndea-reid",
+      "customer": "NDea Reid",
+      "country": "US",
+      "owner": "HUANG Xinhua",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-ndea-reid"
+      ],
+      "lastActiveTime": "2026-12-08 18:39:52",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:moshope-onafuwa",
+      "customerKey": "yiliusheng:moshope-onafuwa",
+      "customer": "Moshope Onafuwa",
+      "country": "UK",
+      "owner": "HUANG Xinhua",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-moshope-onafuwa"
+      ],
+      "lastActiveTime": "2026-12-08 18:39:52",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:abdi-karim",
+      "customerKey": "yiliusheng:abdi-karim",
+      "customer": "abdi karim",
+      "country": "UK",
+      "owner": "HUANG Xinhua",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-abdi-karim"
+      ],
+      "lastActiveTime": "2026-12-06 17:51:17",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:love-fitness",
+      "customerKey": "yiliusheng:love-fitness",
+      "customer": "LOVE FITNESS",
+      "country": "GB",
+      "owner": "Mia Bi",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-love-fitness"
+      ],
+      "lastActiveTime": "2026-12-07 08:29:57",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已发货",
+        "待付款"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:carina-schmid",
+      "customerKey": "yiliusheng:carina-schmid",
+      "customer": "Carina Schmid",
+      "country": "DE",
+      "owner": "Mia Bi",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-carina-schmid"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:henry-bullen",
+      "customerKey": "yiliusheng:henry-bullen",
+      "customer": "Henry Bullen",
+      "country": "UK",
+      "owner": "Peng Iris",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-henry-bullen"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:merriom-hashim",
+      "customerKey": "yiliusheng:merriom-hashim",
+      "customer": "Merriom Hashim",
+      "country": "US",
+      "owner": "Peng Iris",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-merriom-hashim"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:aimee-mclennan",
+      "customerKey": "yiliusheng:aimee-mclennan",
+      "customer": "Aimee McLennan",
+      "country": "AU",
+      "owner": "Bella Huang",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-aimee-mclennan"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "待支付"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:malemela-ann",
+      "customerKey": "yiliusheng:malemela-ann",
+      "customer": "Malemela Ann",
+      "country": "US",
+      "owner": "Bella Huang",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-malemela-ann"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "待支付",
+        "高意向重点跟"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:lorena-concepcion",
+      "customerKey": "yiliusheng:lorena-concepcion",
+      "customer": "Lorena Concepcion",
+      "country": "US",
+      "owner": "Bella Huang",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-lorena-concepcion"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交客户",
+        "待支付",
+        "老客户复购"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:kierra-cunningham",
+      "customerKey": "yiliusheng:kierra-cunningham",
+      "customer": "Kierra Cunningham",
+      "country": "US",
+      "owner": "Bella Huang",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-kierra-cunningham"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:sandra-derival",
+      "customerKey": "yiliusheng:sandra-derival",
+      "customer": "Sandra Derival",
+      "country": "US",
+      "owner": "Bella Huang",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-sandra-derival"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交客户"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:yesh-elfa",
+      "customerKey": "yiliusheng:yesh-elfa",
+      "customer": "Yesh elfa",
+      "country": "CA",
+      "owner": "Bella Huang",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-yesh-elfa"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "-",
+      "tags": [
+        "高意向重点跟"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:amoz-bangayan",
+      "customerKey": "yiliusheng:amoz-bangayan",
+      "customer": "Amoz Bangayan",
+      "country": "US",
+      "owner": "Mia Bi",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-amoz-bangayan"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交老客户",
+        "已收货",
+        "待付款"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:selim-boulahia",
+      "customerKey": "yiliusheng:selim-boulahia",
+      "customer": "Selim Boulahia",
+      "country": "FR",
+      "owner": "Peng Iris",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-selim-boulahia"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "yiliusheng:user-name",
+      "customerKey": "yiliusheng:user-name",
+      "customer": "User name",
+      "country": "GB",
+      "owner": "Peng Iris",
+      "sourceStoreKey": "yiliusheng",
+      "sourceStoreName": "Quanzhou Yiliusheng Technology Co., Ltd.",
+      "sourceRecordIds": [
+        "yiliusheng-user-name"
+      ],
+      "lastActiveTime": "2026-12-10 09:47:00",
+      "stage": "-",
+      "tags": [
+        "待支付",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    }
+  ],
+  "excludedInternalContacts": 4,
+  "storeSummary": [],
+  "fieldAvailability": {
+    "customer": true,
+    "country": true,
+    "owner": true,
+    "lastActiveTime": true,
+    "stage": true,
+    "tags": true,
+    "officialCustomerId": false,
+    "company": false,
+    "officialTier": false,
+    "manualTier": true
+  },
+  "limitations": [
+    "客户键为“店铺 + 客户名称”组合键，不是官方客户 ID；不跨店合并同名客户。",
+    "AI 建议档位依据当前 OneTalk 会话快照的 stage、tags、unread、candidate 字段派生，不是官方客户等级。",
+    "人工分档初始为空；页面确认后保存在当前浏览器，不写入 Alibaba.com 后台。",
+    "Assistant Eva 等提醒卡联系人未计入外部客户分档记录，保留为排除计数供人工核验。"
+  ]
+}

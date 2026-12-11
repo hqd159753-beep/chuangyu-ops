@@ -1,0 +1,732 @@
+{
+  "schemaVersion": "customer-segmentation/v1",
+  "tierDefinitions": [
+    {
+      "key": "L0",
+      "label": "观察",
+      "description": "暂未形成明确采购信号"
+    },
+    {
+      "key": "L1",
+      "label": "初步需求",
+      "description": "已有接触或待确认需求"
+    },
+    {
+      "key": "L2",
+      "label": "明确需求",
+      "description": "需求阶段，需补齐规格或报价"
+    },
+    {
+      "key": "L3",
+      "label": "高意向",
+      "description": "报价、订单推进、待支付或明确意向"
+    },
+    {
+      "key": "L4",
+      "label": "成交/复购",
+      "description": "已成交、已下单、已收货或复购信号"
+    },
+    {
+      "key": "UNASSIGNED",
+      "label": "未分档",
+      "description": "证据不足，等待人工确认"
+    }
+  ],
+  "scope": {
+    "storeKey": "luojiang",
+    "store": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+    "accountScope": "全店全部已授权业务员",
+    "timeRange": {
+      "timezone": "Asia/Shanghai",
+      "start": "2026-12-04 00:00:00",
+      "end": "2026-12-10 23:59:59"
+    }
+  },
+  "records": [
+    {
+      "id": "luojiang:prudence-maersecky",
+      "customerKey": "luojiang:prudence-maersecky",
+      "customer": "prudence maersecky",
+      "country": "KE",
+      "owner": "Lilla Wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "prudence-maersecky"
+      ],
+      "lastActiveTime": "2026-12-10 09:03",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "优质商机",
+        "大货客户"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:matthew-messiha",
+      "customerKey": "luojiang:matthew-messiha",
+      "customer": "Matthew Messiha",
+      "country": "US",
+      "owner": "Viya Bi",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "matthew-messiha"
+      ],
+      "lastActiveTime": "2026-12-10 04:40",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:mariaangeles-flores",
+      "customerKey": "luojiang:mariaangeles-flores",
+      "customer": "MariaAngeles Flores",
+      "country": "US",
+      "owner": "Lilla Wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "mariaangeles-flores"
+      ],
+      "lastActiveTime": "2026-12-10 05:28",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [
+        "大货客户"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:sydney-norvell",
+      "customerKey": "luojiang:sydney-norvell",
+      "customer": "Sydney Norvell",
+      "country": "US",
+      "owner": "Bonnie He",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "sydney-norvell"
+      ],
+      "lastActiveTime": "2026-12-10 09:04",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:olafimihan-rukayat",
+      "customerKey": "luojiang:olafimihan-rukayat",
+      "customer": "Olafimihan Rukayat",
+      "country": "AE",
+      "owner": "Bonnie He",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "olafimihan-rukayat"
+      ],
+      "lastActiveTime": "2026-12-10 09:38",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:rashed-yakhlef",
+      "customerKey": "luojiang:rashed-yakhlef",
+      "customer": "Rashed Yakhlef",
+      "country": "AE",
+      "owner": "Bonnie He",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "rashed-yakhlef"
+      ],
+      "lastActiveTime": "2026-12-10 09:02",
+      "stage": "物流跟进",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:thania-goussen",
+      "customerKey": "luojiang:thania-goussen",
+      "customer": "Thania Goussen",
+      "country": "US",
+      "owner": "Viya Bi",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "thania-goussen"
+      ],
+      "lastActiveTime": "2026-12-08 16:40",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:nomada-athletics",
+      "customerKey": "luojiang:nomada-athletics",
+      "customer": "NOMADA ATHLETICS",
+      "country": "US",
+      "owner": "Viya Bi",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "nomada-athletics"
+      ],
+      "lastActiveTime": "2026-12-08 21:03",
+      "stage": "样品进度",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:anfeerny-santiago",
+      "customerKey": "luojiang:anfeerny-santiago",
+      "customer": "Anfeerny Santiago",
+      "country": "US",
+      "owner": "Viya Bi",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "anfeerny-santiago"
+      ],
+      "lastActiveTime": "2026-12-09 14:21",
+      "stage": "生产中",
+      "tags": [
+        "已成交"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:diane-muberarugo",
+      "customerKey": "luojiang:diane-muberarugo",
+      "customer": "diane muberarugo",
+      "country": "CA",
+      "owner": "Viya Bi",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "diane-muberarugo"
+      ],
+      "lastActiveTime": "2026-12-09 08:36",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:snap-ju",
+      "customerKey": "luojiang:snap-ju",
+      "customer": "Snap Ju",
+      "country": "FR",
+      "owner": "Bonnie He",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "snap-ju"
+      ],
+      "lastActiveTime": "2026-12-10 09:12",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:endurance-eruabor",
+      "customerKey": "luojiang:endurance-eruabor",
+      "customer": "Endurance Eruabor",
+      "country": "CA",
+      "owner": "Bonnie He",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "endurance- eruabor"
+      ],
+      "lastActiveTime": "2026-12-10 09:40",
+      "stage": "待付款",
+      "tags": [
+        "高意向"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:mateusz-mateusz",
+      "customerKey": "luojiang:mateusz-mateusz",
+      "customer": "Mateusz Mateusz",
+      "country": "PL",
+      "owner": "Bonnie He",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "mateusz-mateusz"
+      ],
+      "lastActiveTime": "2026-12-10 09:00",
+      "stage": "待付款",
+      "tags": [
+        "已成交"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:weronika-chovancak",
+      "customerKey": "luojiang:weronika-chovancak",
+      "customer": "Weronika Chovancak",
+      "country": "SK",
+      "owner": "Peng Sarah",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "weronika-chovancak"
+      ],
+      "lastActiveTime": "2026-12-09 21:40",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:saray-javier",
+      "customerKey": "luojiang:saray-javier",
+      "customer": "Saray Javier",
+      "country": "US",
+      "owner": "Peng Sarah",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "saray-javier"
+      ],
+      "lastActiveTime": "2026-12-10 08:14",
+      "stage": "待支付",
+      "tags": [
+        "已成交"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:tanesha-battle",
+      "customerKey": "luojiang:tanesha-battle",
+      "customer": "Tanesha Battle",
+      "country": "US",
+      "owner": "Peng Sarah",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "tanesha-battle"
+      ],
+      "lastActiveTime": "2026-12-09 16:52",
+      "stage": "待支付",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:jonathan-b",
+      "customerKey": "luojiang:jonathan-b",
+      "customer": "Jonathan b",
+      "country": "CA",
+      "owner": "Peng Sarah",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "jonathan-b"
+      ],
+      "lastActiveTime": "2026-12-05 11:51",
+      "stage": "待支付",
+      "tags": [
+        "有意向"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:concepcion-ramos",
+      "customerKey": "luojiang:concepcion-ramos",
+      "customer": "Concepcion Ramos",
+      "country": "PR",
+      "owner": "Peng Sarah",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "concepcion-ramos"
+      ],
+      "lastActiveTime": "2026-12-09 10:12",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "有意向"
+      ],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:ivec-nkosi",
+      "customerKey": "luojiang:ivec-nkosi",
+      "customer": "Ivec Nkosi",
+      "country": "ZA",
+      "owner": "Peng Sarah",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "ivec-nkosi"
+      ],
+      "lastActiveTime": "2026-12-09 16:33",
+      "stage": "询样",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:hector-kaba",
+      "customerKey": "luojiang:hector-kaba",
+      "customer": "Hector Kaba",
+      "country": "US",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "hector-kaba"
+      ],
+      "lastActiveTime": "2026-12-09 21:07",
+      "stage": "ORDER_PROGRESS",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:moses-armstrong-ravula",
+      "customerKey": "luojiang:moses-armstrong-ravula",
+      "customer": "Moses Armstrong-Ravula",
+      "country": "NZ",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "moses-armstrong-ravula"
+      ],
+      "lastActiveTime": "2026-12-10 08:50",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:papo-lochi",
+      "customerKey": "luojiang:papo-lochi",
+      "customer": "papo lochi",
+      "country": "KR",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "papo-lochi"
+      ],
+      "lastActiveTime": "2026-12-09 15:35",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:brittany-gerkey",
+      "customerKey": "luojiang:brittany-gerkey",
+      "customer": "Brittany Gerkey",
+      "country": "US",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "brittany-gerkey"
+      ],
+      "lastActiveTime": "2026-12-09 06:23",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:ajdoesreselling-z",
+      "customerKey": "luojiang:ajdoesreselling-z",
+      "customer": "ajdoesreselling z",
+      "country": "US",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "ajdoesreselling-z"
+      ],
+      "lastActiveTime": "2026-12-09 20:52",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:karen-huynh",
+      "customerKey": "luojiang:karen-huynh",
+      "customer": "karen huynh",
+      "country": "FR",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "karen-huynh"
+      ],
+      "lastActiveTime": "2026-12-10 08:56",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:shannan-johnson",
+      "customerKey": "luojiang:shannan-johnson",
+      "customer": "shannan Johnson",
+      "country": "US",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "shannan-johnson"
+      ],
+      "lastActiveTime": "2026-12-07 08:33",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "luojiang:eduardo-lopezluna",
+      "customerKey": "luojiang:eduardo-lopezluna",
+      "customer": "Eduardo LopezLuna",
+      "country": "MX",
+      "owner": "Lilla wei",
+      "sourceStoreKey": "luojiang",
+      "sourceStoreName": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+      "sourceRecordIds": [
+        "eduardo-lopezluna"
+      ],
+      "lastActiveTime": "2026-12-04 08:35",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [],
+      "unread": true,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    }
+  ],
+  "excludedInternalContacts": 0,
+  "storeSummary": [],
+  "fieldAvailability": {
+    "customer": true,
+    "country": true,
+    "owner": true,
+    "lastActiveTime": true,
+    "stage": true,
+    "tags": true,
+    "officialCustomerId": false,
+    "company": false,
+    "officialTier": false,
+    "manualTier": true
+  },
+  "limitations": [
+    "客户键为“店铺 + 客户名称”组合键，不是官方客户 ID；不跨店合并同名客户。",
+    "AI 建议档位依据当前 OneTalk 会话快照的 stage、tags、unread、candidate 字段派生，不是官方客户等级。",
+    "人工分档初始为空；页面确认后保存在当前浏览器，不写入 Alibaba.com 后台。",
+    "Assistant Eva 等提醒卡联系人未计入外部客户分档记录，保留为排除计数供人工核验。"
+  ]
+}

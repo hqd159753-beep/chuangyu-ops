@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "follow-up-data-check/v2",
+  "scope": {
+    "storeKey": "luojiang",
+    "store": "Quanzhou City Luojiang District Shuangyang Ajie Department Store",
+    "accountScope": "全店全部已授权业务员",
+    "ownerCoverage": ["Lilla Wei", "Viya Bi", "Bonnie He", "Peng Sarah", "Lilla wei", "Peak You"],
+    "ownerConversationCounts": {"Lilla Wei": 10, "Viya Bi": 14, "Bonnie He": 51, "Peng Sarah": 21, "Lilla wei": 15, "Peak You": 7},
+    "timeRange": {"timezone": "Asia/Shanghai", "start": "2026-12-04 00:00:00", "end": "2026-12-10 23:59:59"}
+  },
+  "retrievedDatasets": {"conversations": 118, "messages": 2145, "communicationContacts": false, "followUpQueue": false, "opportunityFollowUp": false},
+  "fieldAvailability": {"customer": true, "company": false, "owner": true, "country": true, "conversationCreateTime": true, "lastActiveTime": true, "conversationStage": true, "tags": true, "lastFollowUpTime": false, "followUpStatus": false, "followUpNode": false, "nextFollowUpTime": false},
+  "records": [
+    {"id":"prudence-maersecky","customer":"prudence maersecky","country":"KE","owner":"Lilla Wei","lastActiveTime":"2026-12-10 09:03","stage":"REQUIREMENT","tags":["优质商机","大货客户"],"unread":true,"candidate":true,"nextStep":"先确认改用提花/刺绣的样品方案、确认春节前需求，不要只催单"},
+    {"id":"matthew-messiha","customer":"Matthew Messiha","country":"US","owner":"Viya Bi","lastActiveTime":"2026-12-10 04:40","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"尽快回复生产进度并给出首件确认时间"},
+    {"id":"mariaangeles-flores","customer":"MariaAngeles Flores","country":"US","owner":"Lilla Wei","lastActiveTime":"2026-12-10 05:28","stage":"ORDER_FULFILLMENT","tags":["大货客户"],"unread":true,"candidate":true,"nextStep":"核对付款状态、最终明细和付款链接是否一致"},
+    {"id":"sydney-norvell","customer":"Sydney Norvell","country":"US","owner":"Bonnie He","lastActiveTime":"2026-12-10 09:04","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"确认袜子尺码、logo/条纹方案，再锁定报价"},
+    {"id":"olafimihan-rukayat","customer":"Olafimihan Rukayat","country":"AE","owner":"Bonnie He","lastActiveTime":"2026-12-10 09:38","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"确认付款及 1,000 件运输安排"},
+    {"id":"rashed-yakhlef","customer":"Rashed Yakhlef","country":"AE","owner":"Bonnie He","lastActiveTime":"2026-12-10 09:02","stage":"物流跟进","tags":[],"unread":true,"candidate":true,"nextStep":"补充可核实的物流节点/追踪信息"},
+    {"id":"thania-goussen","customer":"Thania Goussen","country":"US","owner":"Viya Bi","lastActiveTime":"2026-12-08 16:40","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"依据买家约定时间核对付款"},
+    {"id":"nomada-athletics","customer":"NOMADA ATHLETICS","country":"US","owner":"Viya Bi","lastActiveTime":"2026-12-08 21:03","stage":"样品进度","tags":[],"unread":true,"candidate":true,"nextStep":"更新样品完成情况并确认下一步采购数量"},
+    {"id":"anfeerny-santiago","customer":"Anfeerny Santiago","country":"US","owner":"Viya Bi","lastActiveTime":"2026-12-09 14:21","stage":"生产中","tags":["已成交"],"unread":true,"candidate":true,"nextStep":"按承诺同步生产/出货节点"},
+    {"id":"diane-muberarugo","customer":"diane muberarugo","country":"CA","owner":"Viya Bi","lastActiveTime":"2026-12-09 08:36","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"获取完整地址后给出样品费、运费、MOQ和数量报价"},
+    {"id":"snap-ju","customer":"Snap Ju","country":"FR","owner":"Bonnie He","lastActiveTime":"2026-12-10 09:12","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"分开确认发带付款意向与帽子设计文件/预计数量"},
+    {"id":"endurance- eruabor","customer":"Endurance Eruabor","country":"CA","owner":"Bonnie He","lastActiveTime":"2026-12-10 09:40","stage":"待付款","tags":["高意向"],"unread":true,"candidate":true,"nextStep":"确认目标上市日期、首单用途和付款安排"},
+    {"id":"mateusz-mateusz","customer":"Mateusz Mateusz","country":"PL","owner":"Bonnie He","lastActiveTime":"2026-12-10 09:00","stage":"待付款","tags":["已成交"],"unread":true,"candidate":true,"nextStep":"补齐尺寸视频/测量照片，并明确最终确认点"},
+    {"id":"weronika-chovancak","customer":"Weronika Chovancak","country":"SK","owner":"Peng Sarah","lastActiveTime":"2026-12-09 21:40","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"记录为节后回访，按买家承诺时间复联"},
+    {"id":"saray-javier","customer":"Saray Javier","country":"US","owner":"Peng Sarah","lastActiveTime":"2026-12-10 08:14","stage":"待支付","tags":["已成交"],"unread":true,"candidate":true,"nextStep":"确认调整后的数量，再重算总价和交期"},
+    {"id":"tanesha-battle","customer":"Tanesha Battle","country":"US","owner":"Peng Sarah","lastActiveTime":"2026-12-09 16:52","stage":"待支付","tags":[],"unread":true,"candidate":true,"nextStep":"核对付款计划与价格有效期"},
+    {"id":"jonathan-b","customer":"Jonathan b","country":"CA","owner":"Peng Sarah","lastActiveTime":"2026-12-05 11:51","stage":"待支付","tags":["有意向"],"unread":true,"candidate":true,"nextStep":"等待内部评估结果，可补充样品、材质和价格依据"},
+    {"id":"concepcion-ramos","customer":"Concepcion Ramos","country":"PR","owner":"Peng Sarah","lastActiveTime":"2026-12-09 10:12","stage":"REQUIREMENT","tags":["有意向"],"unread":true,"candidate":true,"nextStep":"确认款式、颜色和最终数量后重新报价"},
+    {"id":"ivec-nkosi","customer":"Ivec Nkosi","country":"ZA","owner":"Peng Sarah","lastActiveTime":"2026-12-09 16:33","stage":"询样","tags":[],"unread":true,"candidate":true,"nextStep":"确认是否接受现有样品及样品费"},
+    {"id":"hector-kaba","customer":"Hector Kaba","country":"US","owner":"Lilla wei","lastActiveTime":"2026-12-09 21:07","stage":"ORDER_PROGRESS","tags":[],"unread":true,"candidate":true,"nextStep":"核对最终数量、颜色和付款状态"},
+    {"id":"moses-armstrong-ravula","customer":"Moses Armstrong-Ravula","country":"NZ","owner":"Lilla wei","lastActiveTime":"2026-12-10 08:50","stage":"ORDER_FULFILLMENT","tags":[],"unread":true,"candidate":true,"nextStep":"保存退款/发货凭据并补发追踪号"},
+    {"id":"papo-lochi","customer":"papo lochi","country":"KR","owner":"Lilla wei","lastActiveTime":"2026-12-09 15:35","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"提供真实可核验的样品/设备资料后再谈打样和MOQ"},
+    {"id":"brittany-gerkey","customer":"Brittany Gerkey","country":"US","owner":"Lilla wei","lastActiveTime":"2026-12-09 06:23","stage":"ORDER_FULFILLMENT","tags":[],"unread":true,"candidate":true,"nextStep":"核对颜色拆分、金额和付款状态"},
+    {"id":"ajdoesreselling-z","customer":"ajdoesreselling z","country":"US","owner":"Lilla wei","lastActiveTime":"2026-12-09 20:52","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"补齐logo、数量、颜色和收货信息后报价"},
+    {"id":"karen-huynh","customer":"karen huynh","country":"FR","owner":"Lilla wei","lastActiveTime":"2026-12-10 08:56","stage":"ORDER_FULFILLMENT","tags":[],"unread":true,"candidate":true,"nextStep":"记录满意度并把交叉销售与售后回访分开"},
+    {"id":"shannan-johnson","customer":"shannan Johnson","country":"US","owner":"Lilla wei","lastActiveTime":"2026-12-07 08:33","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"nextStep":"确认产品、品牌文件、数量和 dropship 要求"},
+    {"id":"eduardo-lopezluna","customer":"Eduardo LopezLuna","country":"MX","owner":"Lilla wei","lastActiveTime":"2026-12-04 08:35","stage":"ORDER_FULFILLMENT","tags":[],"unread":true,"candidate":true,"nextStep":"到物流节点可用时补发追踪号"}
+  ],
+  "ownerSummary": [
+    {"owner":"Lilla Wei","conversations":10,"candidateRecords":2},
+    {"owner":"Viya Bi","conversations":14,"candidateRecords":5},
+    {"owner":"Bonnie He","conversations":51,"candidateRecords":6},
+    {"owner":"Peng Sarah","conversations":21,"candidateRecords":6},
+    {"owner":"Lilla wei","conversations":15,"candidateRecords":7},
+    {"owner":"Peak You","conversations":7,"candidateRecords":0}
+  ],
+  "limitations": ["records 是 OneTalk 会话快照中的候选跟进记录，不是 communication_contacts 或官方待跟进队列。", "建议下一步是人工确认内容，不是后台 nextFollowUpTime。", "公司字段、官方跟进状态/节点和下一步时间未返回。"]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "follow-up-data-check/v2",
+  "scope": {
+    "storeKey": "yiliusheng",
+    "store": "Quanzhou Yiliusheng Technology Co., Ltd.",
+    "accountScope": "全店全部已授权业务员",
+    "ownerCoverage": ["Lilla Wei", "Bella Huang", "HUANG Xinhua", "Peng Iris", "Peak You", "Mia Bi"],
+    "ownerConversationCounts": {"Lilla Wei": 9, "Bella Huang": 30, "HUANG Xinhua": 4, "Peng Iris": 21, "Peak You": 2, "Mia Bi": 52},
+    "timeRange": {"timezone": "Asia/Shanghai", "start": "2026-12-04 00:00:00", "end": "2026-12-10 09:48:00"}
+  },
+  "retrievedDatasets": {"conversations": 118, "messages": 1512, "communicationContacts": false, "followUpQueue": false, "opportunityFollowUp": false},
+  "fieldAvailability": {"customer": true, "company": false, "owner": true, "country": true, "conversationCreateTime": true, "lastActiveTime": true, "conversationStage": true, "tags": true, "latestMessageSenderRole": true, "unreadCount": true, "lastFollowUpTime": false, "followUpStatus": false, "followUpNode": false, "nextFollowUpTime": false, "officialOpportunityId": false},
+  "records": [
+    {"id":"yiliusheng-ndea-reid","customer":"NDea Reid","country":"US","owner":"HUANG Xinhua","lastActiveTime":"2026-12-08 18:39:52","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":2,"nextStep":"人工核验批量定制袜询盘卡与设计需求，确认是否存在官方跟进任务"},
+    {"id":"yiliusheng-moshope-onafuwa","customer":"Moshope Onafuwa","country":"UK","owner":"HUANG Xinhua","lastActiveTime":"2026-12-08 18:39:52","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":2,"nextStep":"核验询盘卡内容并补齐官方跟进记录"},
+    {"id":"yiliusheng-assistant-eva-huang","customer":"Assistant Eva","country":"CN","owner":"HUANG Xinhua","lastActiveTime":"2026-12-07 09:29:05","stage":"CANNOT","tags":[],"unread":true,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":1,"nextStep":"人工确认 Eva 提醒卡性质，不直接视为官方商机节点"},
+    {"id":"yiliusheng-abdi-karim","customer":"abdi karim","country":"UK","owner":"HUANG Xinhua","lastActiveTime":"2026-12-06 17:51:17","stage":"REQUIREMENT","tags":[],"unread":true,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":5,"nextStep":"回复 Logo、30 双数量与价格问题，并核验官方跟进状态"},
+    {"id":"yiliusheng-love-fitness","customer":"LOVE FITNESS","country":"GB","owner":"Mia Bi","lastActiveTime":"2026-12-07 08:29:57","stage":"-","tags":["优质商机","已发货","待付款"],"unread":false,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":0,"nextStep":"人工核验发货、付款与复购信息，勿将标签直接作为官方状态"},
+    {"id":"yiliusheng-assistant-eva-mia","customer":"Assistant Eva","country":"CN","owner":"Mia Bi","lastActiveTime":"2026-12-10 09:22:22","stage":"CANNOT","tags":[],"unread":true,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":1,"nextStep":"人工确认 Eva 提醒卡性质，不直接视为官方商机节点"},
+    {"id":"yiliusheng-assistant-eva-peng","customer":"Assistant Eva","country":"CN","owner":"Peng Iris","lastActiveTime":"2026-12-09 14:26:48","stage":"CANNOT","tags":[],"unread":false,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":0,"nextStep":"人工确认消息来源与跟进归属"},
+    {"id":"yiliusheng-assistant-eva-bella","customer":"Assistant Eva","country":"CN","owner":"Bella Huang","lastActiveTime":"2026-12-09 09:53:32","stage":"CANNOT","tags":[],"unread":false,"candidate":true,"latestMessageSenderRole":"buyer","unreadCount":0,"nextStep":"人工确认消息来源与跟进归属"},
+    {"id":"yiliusheng-carina-schmid","customer":"Carina Schmid","country":"DE","owner":"Mia Bi","lastActiveTime":"2026-12-10 09:47:00","stage":"QUOTATION_CONSULTATION","tags":[],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"跟进定制袜数量、材料、DDP/FOB、样品、周期与目录需求"},
+    {"id":"yiliusheng-henry-bullen","customer":"Henry Bullen","country":"UK","owner":"Peng Iris","lastActiveTime":"2026-12-10 09:47:00","stage":"REQUIREMENT","tags":[],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"补充 Coolmax 袜子规格、数量、MOQ、包装、样品、价格与运输确认"},
+    {"id":"yiliusheng-merriom-hashim","customer":"Merriom Hashim","country":"US","owner":"Peng Iris","lastActiveTime":"2026-12-10 09:47:00","stage":"QUOTATION_CONSULTATION","tags":["优质商机","有意向"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"确认颜色调整、300 双数量及三双一组包装"},
+    {"id":"yiliusheng-aimee-mclennan","customer":"Aimee McLennan","country":"AU","owner":"Bella Huang","lastActiveTime":"2026-12-10 09:47:00","stage":"REQUIREMENT","tags":["待支付"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"核验定制印花文件、数量与付款状态"},
+    {"id":"yiliusheng-malemela-ann","customer":"Malemela Ann","country":"US","owner":"Bella Huang","lastActiveTime":"2026-12-10 09:47:00","stage":"REQUIREMENT","tags":["待支付","高意向重点跟"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"确认头带颜色修改、DDP安排、节日交期与下单时间"},
+    {"id":"yiliusheng-lorena-concepcion","customer":"Lorena Concepcion","country":"US","owner":"Bella Huang","lastActiveTime":"2026-12-10 09:47:00","stage":"-","tags":["优质商机","已成交客户","待支付","老客户复购"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"核对25件定制T恤尺码拆分及付款状态"},
+    {"id":"yiliusheng-kierra-cunningham","customer":"Kierra Cunningham","country":"US","owner":"Bella Huang","lastActiveTime":"2026-12-10 09:47:00","stage":"REQUIREMENT","tags":[],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"跟进运动头带面料、防滑、Logo、包装、样品、MOQ和交期"},
+    {"id":"yiliusheng-sandra-derival","customer":"Sandra Derival","country":"US","owner":"Bella Huang","lastActiveTime":"2026-12-10 09:47:00","stage":"-","tags":["优质商机","已成交客户"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"确认预算方案、包装或数量调整后的采购意向"},
+    {"id":"yiliusheng-yesh-elfa","customer":"Yesh elfa","country":"CA","owner":"Bella Huang","lastActiveTime":"2026-12-10 09:47:00","stage":"-","tags":["高意向重点跟"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"确认产品、20件价格、颜色材质与圣诞交期"},
+    {"id":"yiliusheng-amoz-bangayan","customer":"Amoz Bangayan","country":"US","owner":"Mia Bi","lastActiveTime":"2026-12-10 09:47:00","stage":"-","tags":["优质商机","已成交老客户","已收货","待付款"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"确认MOQ 100双、长期价格与付款安排"},
+    {"id":"yiliusheng-selim-boulahia","customer":"Selim Boulahia","country":"FR","owner":"Peng Iris","lastActiveTime":"2026-12-10 09:47:00","stage":"QUOTATION_CONSULTATION","tags":["优质商机","有意向"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"跟进100/200双报价、运输方案及价格异议"},
+    {"id":"yiliusheng-user-name","customer":"User name","country":"GB","owner":"Peng Iris","lastActiveTime":"2026-12-10 09:47:00","stage":"-","tags":["待支付","有意向"],"unread":false,"candidate":true,"latestMessageSenderRole":"seller","unreadCount":0,"nextStep":"人工核验定制袜项目的付款状态与官方跟进节点"}
+  ],
+  "ownerSummary": [
+    {"owner":"Lilla Wei","conversations":9,"candidateRecords":0},
+    {"owner":"Bella Huang","conversations":30,"candidateRecords":7},
+    {"owner":"HUANG Xinhua","conversations":4,"candidateRecords":4},
+    {"owner":"Peng Iris","conversations":21,"candidateRecords":5},
+    {"owner":"Peak You","conversations":2,"candidateRecords":0},
+    {"owner":"Mia Bi","conversations":52,"candidateRecords":4}
+  ],
+  "limitations": ["当前 records 为 OneTalk 会话快照中可核验的候选记录，不是 communication_contacts、官方 follow-up queue 或 opportunity follow-up。", "本轮统计覆盖 118 个会话和 1,512 条消息，但可供工作台逐行展示的候选清单仅包含本轮正文明确返回的记录，未对其余会话补造客户、负责人、时间或状态。", "会话 stage、tags、lastActiveTime、latestMessageSenderRole 和未读字段均保留为原始快照字段，不能改称官方跟进节点、官方最后跟进时间、统一商机等级或官方队列状态。", "公司字段、官方商机 ID、官方跟进状态、官方最后跟进时间和下一步时间未返回。", "Assistant Eva 为消息快照中的提醒卡联系人，需人工确认，不直接视为商机客户或官方跟进对象。"]
+}

@@ -1,0 +1,28 @@
+{
+  "versionName": "chuangyu-ops-v3-three-store-data-2026-12-09",
+  "label": "创煜运营中枢 · 三店真实数据 v3 基线",
+  "createdAt": "2026-12-09T07:00:32+08:00",
+  "projectPath": "C:/Users/HQDGG/AccioWork/2026-12-09-10-33-09-246-0609a34f/chuangyu-ops-20261209070032",
+  "snapshotFile": "public/operations-snapshot.json",
+  "snapshotSchema": "chuangyu-ops-snapshot-v3",
+  "stores": [
+    {"storeKey":"chuangyu","name":"Quanzhou Chuangyu Textile Co., Ltd.","connectId":"alibaba:1203e104944c"},
+    {"storeKey":"yiliusheng","name":"Quanzhou Yiliusheng Technology Co., Ltd.","connectId":"alibaba:21fccaa66e37"},
+    {"storeKey":"luojiang","name":"Quanzhou City Luojiang District Shuangyang Ajie Department Store","connectId":"alibaba:9794554852c7"}
+  ],
+  "baselineFiles": [
+    "src/App.tsx",
+    "src/dataAdapter.ts",
+    "src/styles.css",
+    "public/operations-snapshot.json",
+    "operations-snapshot.json",
+    "package.json",
+    "package-lock.json"
+  ],
+  "validation": {
+    "build": "passed before baseline capture",
+    "snapshotStoreCount": 3,
+    "snapshotAggregateBusinessLeads": 15199,
+    "rollbackNote": "此基线用于本工作区回滚参考；未修改原始三店快照文件。"
+  }
+}

@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "customer-segmentation/v1",
+  "tierDefinitions": [
+    {
+      "key": "L0",
+      "label": "观察",
+      "description": "暂未形成明确采购信号"
+    },
+    {
+      "key": "L1",
+      "label": "初步需求",
+      "description": "已有接触或待确认需求"
+    },
+    {
+      "key": "L2",
+      "label": "明确需求",
+      "description": "需求阶段，需补齐规格或报价"
+    },
+    {
+      "key": "L3",
+      "label": "高意向",
+      "description": "报价、订单推进、待支付或明确意向"
+    },
+    {
+      "key": "L4",
+      "label": "成交/复购",
+      "description": "已成交、已下单、已收货或复购信号"
+    },
+    {
+      "key": "UNASSIGNED",
+      "label": "未分档",
+      "description": "证据不足，等待人工确认"
+    }
+  ],
+  "scope": {
+    "storeKey": "chuangyu",
+    "store": "Quanzhou Chuangyu Textile Co., Ltd.",
+    "accountScope": "全店全部已授权业务员",
+    "timeRange": {
+      "timezone": "Asia/Shanghai",
+      "start": "2026-12-04 00:00:00",
+      "end": "2026-12-10 09:56:42"
+    }
+  },
+  "records": [
+    {
+      "id": "chuangyu:bonita-glm",
+      "customerKey": "chuangyu:bonita-glm",
+      "customer": "Bonita GLM",
+      "country": "CA",
+      "owner": "Tiya Bi",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-bonita-glm"
+      ],
+      "lastActiveTime": "2026-12-05 09:50:49",
+      "stage": "-",
+      "tags": [
+        "待付款"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:chindikani-nyirenda",
+      "customerKey": "chuangyu:chindikani-nyirenda",
+      "customer": "Chindikani Nyirenda",
+      "country": "US",
+      "owner": "Venus Wei",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-chindikani-nyirenda"
+      ],
+      "lastActiveTime": "2026-12-04 08:35:50",
+      "stage": "ORDER_PROGRESS",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:yifat-lissak",
+      "customerKey": "chuangyu:yifat-lissak",
+      "customer": "Yifat Lissak",
+      "country": "IL",
+      "owner": "Venus Wei",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-yifat-lissak"
+      ],
+      "lastActiveTime": "2026-12-09 19:37:58",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:ashley-allen",
+      "customerKey": "chuangyu:ashley-allen",
+      "customer": "Ashley Allen",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-ashley-allen"
+      ],
+      "lastActiveTime": "2026-12-09 15:12:48",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:sadio-diakhite",
+      "customerKey": "chuangyu:sadio-diakhite",
+      "customer": "Sadio Diakhite",
+      "country": "FR",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-sadio-diakhite"
+      ],
+      "lastActiveTime": "2026-12-05 11:02:20",
+      "stage": "-",
+      "tags": [
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:timo-hofstetter",
+      "customerKey": "chuangyu:timo-hofstetter",
+      "customer": "timo hofstetter",
+      "country": "CH",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-timo-hofstetter"
+      ],
+      "lastActiveTime": "2026-12-05 15:06:48",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "待支付"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:roy-van-nieuwenhuizen",
+      "customerKey": "chuangyu:roy-van-nieuwenhuizen",
+      "customer": "roy van nieuwenhuizen",
+      "country": "NL",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-roy-van-nieuwenhuizen"
+      ],
+      "lastActiveTime": "2026-12-08 14:33:19",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:vanessa-garcia",
+      "customerKey": "chuangyu:vanessa-garcia",
+      "customer": "vanessa garcia",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-vanessa-garcia"
+      ],
+      "lastActiveTime": "2026-12-05 15:25:42",
+      "stage": "-",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:charlene-charlene",
+      "customerKey": "chuangyu:charlene-charlene",
+      "customer": "Charlene Charlene",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-charlene-charlene"
+      ],
+      "lastActiveTime": "2026-12-08 17:20:46",
+      "stage": "-",
+      "tags": [
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:nkouh-cedric-manuel-fleury",
+      "customerKey": "chuangyu:nkouh-cedric-manuel-fleury",
+      "customer": "Nkouh cedric manuel fleury",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-nkouh-cedric-manuel-fleury"
+      ],
+      "lastActiveTime": "2026-12-09 14:30:24",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "待支付"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:tarell-flow",
+      "customerKey": "chuangyu:tarell-flow",
+      "customer": "Tarell Flow",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-tarell-flow"
+      ],
+      "lastActiveTime": "2026-12-08 14:48:55",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "待支付"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:faith-sunday",
+      "customerKey": "chuangyu:faith-sunday",
+      "customer": "faith Sunday",
+      "country": "IT",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-faith-sunday"
+      ],
+      "lastActiveTime": "2026-12-08 14:43:53",
+      "stage": "-",
+      "tags": [
+        "待支付"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:antionette-duncan",
+      "customerKey": "chuangyu:antionette-duncan",
+      "customer": "Antionette Duncan",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-antionette-duncan"
+      ],
+      "lastActiveTime": "2026-12-05 15:10:07",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交",
+        "样品单"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:saleah-parks",
+      "customerKey": "chuangyu:saleah-parks",
+      "customer": "Saleah parks",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-saleah-parks"
+      ],
+      "lastActiveTime": "2026-12-09 14:45:05",
+      "stage": "-",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:john-siaca",
+      "customerKey": "chuangyu:john-siaca",
+      "customer": "John Siaca",
+      "country": "PR",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-john-siaca"
+      ],
+      "lastActiveTime": "2026-12-05 11:27:45",
+      "stage": "-",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:luisenrique-alegresarmiento",
+      "customerKey": "chuangyu:luisenrique-alegresarmiento",
+      "customer": "LuisEnrique AlegreSarmiento",
+      "country": "PE",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-luisenrique-alegresarmiento"
+      ],
+      "lastActiveTime": "2026-12-05 15:41:56",
+      "stage": "-",
+      "tags": [
+        "潜客运营"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:daniel-shedden",
+      "customerKey": "chuangyu:daniel-shedden",
+      "customer": "Daniel Shedden",
+      "country": "CR",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-daniel-shedden"
+      ],
+      "lastActiveTime": "2026-12-09 06:23:01",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机",
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:luz-mena",
+      "customerKey": "chuangyu:luz-mena",
+      "customer": "Luz Mena",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-luz-mena"
+      ],
+      "lastActiveTime": "2026-12-08 14:30:04",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:eden-ann-domingo",
+      "customerKey": "chuangyu:eden-ann-domingo",
+      "customer": "Eden Ann Domingo",
+      "country": "PH",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-eden-ann-domingo"
+      ],
+      "lastActiveTime": "2026-12-09 14:36:18",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:brittany-johnson",
+      "customerKey": "chuangyu:brittany-johnson",
+      "customer": "Brittany Johnson",
+      "country": "BS",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-brittany-johnson"
+      ],
+      "lastActiveTime": "2026-12-05 14:35:36",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:josepablo-vargas",
+      "customerKey": "chuangyu:josepablo-vargas",
+      "customer": "JosePablo Vargas",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-josepablo-vargas"
+      ],
+      "lastActiveTime": "2026-12-07 09:59:52",
+      "stage": "-",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:anyelina-espinal",
+      "customerKey": "chuangyu:anyelina-espinal",
+      "customer": "Anyelina Espinal",
+      "country": "CY",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-anyelina-espinal"
+      ],
+      "lastActiveTime": "2026-12-05 15:24:40",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:jaden-crotzer",
+      "customerKey": "chuangyu:jaden-crotzer",
+      "customer": "Jaden Crotzer",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-jaden-crotzer"
+      ],
+      "lastActiveTime": "2026-12-05 15:46:53",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:anna-johansen",
+      "customerKey": "chuangyu:anna-johansen",
+      "customer": "Anna Johansen",
+      "country": "FR",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-anna-johansen"
+      ],
+      "lastActiveTime": "2026-12-05 15:24:40",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交",
+        "待支付"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:franklin-cedeno",
+      "customerKey": "chuangyu:franklin-cedeno",
+      "customer": "franklin cedeno",
+      "country": "VE",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-franklin-cedeno"
+      ],
+      "lastActiveTime": "2026-12-09 14:39:38",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:tony-inderbitzin",
+      "customerKey": "chuangyu:tony-inderbitzin",
+      "customer": "Tony Inderbitzin",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-tony-inderbitzin"
+      ],
+      "lastActiveTime": "2026-12-05 15:15:48",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:marlyn-perez",
+      "customerKey": "chuangyu:marlyn-perez",
+      "customer": "Marlyn Perez",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-marlyn-perez"
+      ],
+      "lastActiveTime": "2026-12-05 15:13:50",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:m-pollack",
+      "customerKey": "chuangyu:m-pollack",
+      "customer": "M pollack",
+      "country": "US",
+      "owner": "Nicole Peng",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-m-pollack"
+      ],
+      "lastActiveTime": "2026-12-09 15:34:21",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "有意向"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:francis-nyeekpee",
+      "customerKey": "chuangyu:francis-nyeekpee",
+      "customer": "FRANCIS NYEEKPEE",
+      "country": "US",
+      "owner": "Peak You",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-francis-nyeekpee"
+      ],
+      "lastActiveTime": "2026-12-10 09:43:41",
+      "stage": "-",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L1",
+      "aiTierReason": "存在候选或未读快照信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:keairrica-richardson",
+      "customerKey": "chuangyu:keairrica-richardson",
+      "customer": "KeAirrica Richardson",
+      "country": "US",
+      "owner": "Peak You",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-keairrica-richardson"
+      ],
+      "lastActiveTime": "2026-12-07 19:54:20",
+      "stage": "-",
+      "tags": [
+        "优质商机",
+        "已下单"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:lucas-merlo",
+      "customerKey": "chuangyu:lucas-merlo",
+      "customer": "lucas merlo",
+      "country": "AR",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-lucas-merlo"
+      ],
+      "lastActiveTime": "2026-12-08 14:24:45",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:abekeandco-matilda",
+      "customerKey": "chuangyu:abekeandco-matilda",
+      "customer": "AbekeandCo Matilda",
+      "country": "UK",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-abekeandco-matilda"
+      ],
+      "lastActiveTime": "2026-12-08 11:29:58",
+      "stage": "ORDER_PROGRESS",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:paul-angell",
+      "customerKey": "chuangyu:paul-angell",
+      "customer": "Paul Angell",
+      "country": "UK",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-paul-angell"
+      ],
+      "lastActiveTime": "2026-12-10 09:53:38",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:briel-dickson",
+      "customerKey": "chuangyu:briel-dickson",
+      "customer": "Briel Dickson",
+      "country": "US",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-briel-dickson"
+      ],
+      "lastActiveTime": "2026-12-10 08:50:51",
+      "stage": "ORDER_PROGRESS",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:afton-farley",
+      "customerKey": "chuangyu:afton-farley",
+      "customer": "Afton Farley",
+      "country": "US",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-afton-farley"
+      ],
+      "lastActiveTime": "2026-12-08 11:35:57",
+      "stage": "ORDER_FULFILLMENT",
+      "tags": [
+        "优质商机",
+        "已成交"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L4",
+      "aiTierReason": "快照标签包含成交、下单、收货或复购信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:aisha-kuchazi",
+      "customerKey": "chuangyu:aisha-kuchazi",
+      "customer": "Aisha Kuchazi",
+      "country": "NG",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-aisha-kuchazi"
+      ],
+      "lastActiveTime": "2026-12-08 11:29:09",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:ama-k",
+      "customerKey": "chuangyu:ama-k",
+      "customer": "Ama k",
+      "country": "UK",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-ama-k"
+      ],
+      "lastActiveTime": "2026-12-08 11:36:51",
+      "stage": "ORDER_PROGRESS",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:thejocker-sas",
+      "customerKey": "chuangyu:thejocker-sas",
+      "customer": "theJocker SAS",
+      "country": "MX",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-thejocker-sas"
+      ],
+      "lastActiveTime": "2026-12-08 11:23:18",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:mohamed-latreche",
+      "customerKey": "chuangyu:mohamed-latreche",
+      "customer": "mohamed latreche",
+      "country": "ES",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-mohamed-latreche"
+      ],
+      "lastActiveTime": "2026-12-08 11:39:37",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:haito-inuyama",
+      "customerKey": "chuangyu:haito-inuyama",
+      "customer": "Haito Inuyama",
+      "country": "JP",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-haito-inuyama"
+      ],
+      "lastActiveTime": "2026-12-09 23:10:01",
+      "stage": "ORDER_PROGRESS",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:utkbb-msyqusw",
+      "customerKey": "chuangyu:utkbb-msyqusw",
+      "customer": "utkbb msyqusw",
+      "country": "US",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-utkbb-msyqusw"
+      ],
+      "lastActiveTime": "2026-12-07 14:00:13",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:esther-lowinger",
+      "customerKey": "chuangyu:esther-lowinger",
+      "customer": "esther lowinger",
+      "country": "US",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-esther-lowinger"
+      ],
+      "lastActiveTime": "2026-12-08 08:50:16",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:sandra-pacheco",
+      "customerKey": "chuangyu:sandra-pacheco",
+      "customer": "Sandra Pacheco",
+      "country": "US",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-sandra-pacheco"
+      ],
+      "lastActiveTime": "2026-12-08 11:19:02",
+      "stage": "ORDER_PROGRESS",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:alfa-abreu",
+      "customerKey": "chuangyu:alfa-abreu",
+      "customer": "Alfa Abreu",
+      "country": "US",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-alfa-abreu"
+      ],
+      "lastActiveTime": "2026-12-10 08:51:41",
+      "stage": "ORDER_PROGRESS",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:jaydee-richardz",
+      "customerKey": "chuangyu:jaydee-richardz",
+      "customer": "Jaydee Richardz",
+      "country": "JM",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-jaydee-richardz"
+      ],
+      "lastActiveTime": "2026-12-07 08:46:40",
+      "stage": "REQUIREMENT",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:aseel-a",
+      "customerKey": "chuangyu:aseel-a",
+      "customer": "Aseel A",
+      "country": "SA",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-aseel-a"
+      ],
+      "lastActiveTime": "2026-12-08 11:30:42",
+      "stage": "QUOTATION_CONSULTATION",
+      "tags": [
+        "优质商机"
+      ],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L3",
+      "aiTierReason": "快照标签或阶段包含报价、订单推进、待支付或高意向信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:sophia-ighiouer",
+      "customerKey": "chuangyu:sophia-ighiouer",
+      "customer": "Sophia Ighiouer",
+      "country": "NC",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-sophia-ighiouer"
+      ],
+      "lastActiveTime": "2026-12-08 13:03:21",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:yass-bekkaoui",
+      "customerKey": "chuangyu:yass-bekkaoui",
+      "customer": "Yass Bekkaoui",
+      "country": "FR",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-yass-bekkaoui"
+      ],
+      "lastActiveTime": "2026-12-10 09:56:41",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    },
+    {
+      "id": "chuangyu:adaluisa-jimenez",
+      "customerKey": "chuangyu:adaluisa-jimenez",
+      "customer": "Adaluisa Jimenez",
+      "country": "AT",
+      "owner": "Rachel Yang",
+      "sourceStoreKey": "chuangyu",
+      "sourceStoreName": "Quanzhou Chuangyu Textile Co., Ltd.",
+      "sourceRecordIds": [
+        "chuangyu-adaluisa-jimenez"
+      ],
+      "lastActiveTime": "2026-12-07 22:08:42",
+      "stage": "REQUIREMENT",
+      "tags": [],
+      "unread": false,
+      "candidate": true,
+      "aiTier": "L2",
+      "aiTierReason": "快照阶段为需求或标签包含大货/样品信号",
+      "manualTier": null,
+      "manualStatus": "unconfirmed",
+      "evidence": [
+        "OneTalk 会话快照"
+      ]
+    }
+  ],
+  "excludedInternalContacts": 4,
+  "storeSummary": [],
+  "fieldAvailability": {
+    "customer": true,
+    "country": true,
+    "owner": true,
+    "lastActiveTime": true,
+    "stage": true,
+    "tags": true,
+    "officialCustomerId": false,
+    "company": false,
+    "officialTier": false,
+    "manualTier": true
+  },
+  "limitations": [
+    "客户键为“店铺 + 客户名称”组合键，不是官方客户 ID；不跨店合并同名客户。",
+    "AI 建议档位依据当前 OneTalk 会话快照的 stage、tags、unread、candidate 字段派生，不是官方客户等级。",
+    "人工分档初始为空；页面确认后保存在当前浏览器，不写入 Alibaba.com 后台。",
+    "Assistant Eva 等提醒卡联系人未计入外部客户分档记录，保留为排除计数供人工核验。"
+  ]
+}

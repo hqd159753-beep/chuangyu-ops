@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "chuangyu-ops-december-inquiries-v1",
+  "timezone": "Asia/Shanghai",
+  "period": {
+    "start": "2026-12-01",
+    "endExclusive": "2026-12-12"
+  },
+  "source": {
+    "system": "Alibaba.com OneTalk chat-analysis",
+    "storeKey": "chuangyu",
+    "storeName": "Quanzhou Chuangyu Textile Co., Ltd.",
+    "account": "Bella Peng",
+    "capturedAt": "2026-12-11T07:00:40+08:00",
+    "coverage": "2026-12-01 至 2026-12-11 当前取数时点（含首尾日期）",
+    "sessions": 0,
+    "messages": 0,
+    "completedOrders": 0,
+    "truncated": false,
+    "evidenceFile": "C:\\Users\\HQDGG\\AccioWork\\2026-12-09-10-33-09-246-0609a34f\\deliveries\\20261211\\ca-20261211-111751\\.direct_answer.4cf68ea5-8017-4436-b124-a5dd7e175ca3.md"
+  },
+  "scopes": [
+    {
+      "storeKey": "chuangyu",
+      "status": "synced",
+      "rows": []
+    }
+  ],
+  "aggregate": {
+    "storeKey": "chuangyu",
+    "status": "synced",
+    "rows": []
+  },
+  "limitations": [
+    "本轮返回 0 个会话、0 条消息、0 笔完成交易订单；没有可逐条填入的客户、负责人、官方询盘 ID 或官方买家等级。",
+    "本数据源仅覆盖当前授权店铺及当前账号 Bella Peng，不跨店、不用其他店铺或旧数据替代。"
+  ]
+}

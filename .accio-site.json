@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "siteId": "chuangyu-ops-20261209070032",
+  "name": "chuangyu-ops-20261209070032",
+  "kind": "react-vite",
+  "devCommand": "vite",
+  "buildCommand": "vite build",
+  "outputDir": "dist",
+  "entry": "index.html",
+  "createdBy": "accio-site-builder",
+  "createdAt": "2026-12-09T02:34:29Z",
+  "installedAt": "2026-12-09T03:10:45.501Z",
+  "databaseUrl": "",
+  "platform": "alibaba-international"
+}
